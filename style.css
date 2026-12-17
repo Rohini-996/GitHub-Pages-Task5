@@ -1,0 +1,303 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5ff;
+    color: #191644;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: white;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6024d7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #191644;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #6024d7;
+}
+
+/* Hero Section */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 8%;
+    background: linear-gradient(120deg, #f5f0ff, #dcdcff);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h3 {
+    font-size: 26px;
+    color: #6024d7;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #6024d7;
+}
+
+.hero-content h2 {
+    font-size: 25px;
+    color: #505070;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #6024d7;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #4214a8;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 12px 25px;
+    border: 2px solid #6024d7;
+    color: #191644;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.btn-outline:hover {
+    background: #6024d7;
+    color: white;
+}
+
+/* Cloud Illustration */
+
+.hero-image {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cloud {
+    font-size: 180px;
+    color: #2685f5;
+    position: relative;
+}
+
+.cloud span {
+    position: absolute;
+    font-size: 70px;
+    color: white;
+    top: 65px;
+    left: 55px;
+}
+
+.tech-icon {
+    position: absolute;
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #aaa;
+    font-weight: bold;
+}
+
+.docker {
+    bottom: 10px;
+    right: 0;
+}
+
+.github {
+    top: 10px;
+    left: 0;
+}
+
+.aws {
+    bottom: 10px;
+    left: 0;
+    color: #ff9900;
+}
+
+.k8s {
+    top: 10px;
+    right: 0;
+    color: #326ce5;
+}
+
+/* Cards */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.card {
+    flex: 1;
+    text-align: center;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #ddd;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icon {
+    font-size: 40px;
+    color: #6024d7;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #505070;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #6024d7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color: #505070;
+}
+
+.contact a {
+    margin: 5px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: #201b42;
+    color: white;
+    padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+
